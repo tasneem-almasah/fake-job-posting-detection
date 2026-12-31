@@ -1,0 +1,10 @@
+{
+  "tfidf_logreg": {
+    "precision_fake": 0.689,
+    "recall_fake": 0.867,
+    "f1_fake": 0.768,
+    "ms_per_posting": 0.7677,
+    "model_size_mb": 29.8,
+    "hardware": "CPU (Laptop)"
+  }
+}

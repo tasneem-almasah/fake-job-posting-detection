@@ -3,6 +3,7 @@ data/
 *.csv
 kaggle.json
 results/checkpoints/
+models/
 
 
 # Byte-compiled / optimized / DLL files
