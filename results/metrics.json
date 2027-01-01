@@ -3,8 +3,19 @@
     "precision_fake": 0.689,
     "recall_fake": 0.867,
     "f1_fake": 0.768,
-    "ms_per_posting": 0.7677,
+    "ms_per_posting": 0.7186,
     "model_size_mb": 29.8,
     "hardware": "CPU (Laptop)"
+  },
+  "distilbert": {
+    "precision_fake": 0.907,
+    "recall_fake": 0.836,
+    "f1_fake": 0.87,
+    "ms_per_posting": 4.6633,
+    "model_size_mb": 255.4,
+    "hardware": "GPU (Colab T4, batch 32, fp16)",
+    "threshold": 0.5,
+    "best_epoch": 3,
+    "hub_repo": "tasneem44/distilbert-fake-job-postings"
   }
 }
